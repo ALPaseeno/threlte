@@ -68,7 +68,7 @@
   useTask(
     () => {
       doResize()
-      stop()
+      running = false
     },
     {
       stage: untrack(() => stage),
